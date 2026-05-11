@@ -1,2 +1,1 @@
-hiiiiiiii, kamal lovesssss mishkaaaaaa
-# usp-lab-preparation-repo
+USP Lab Question Bank + Solutions
