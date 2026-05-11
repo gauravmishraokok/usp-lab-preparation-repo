@@ -1,3 +1,8 @@
+/*
+Exercise 11a:
+Write a program to differentiate between dup and dup2 functions.
+*/
+
 #include <stdio.h>
 #include <fcntl.h>
 #include <unistd.h>

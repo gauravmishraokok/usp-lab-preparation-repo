@@ -1,3 +1,8 @@
+/*
+Exercise 9a:
+Write a C program to demonstrate the usage of umask and chmod functions.
+*/
+
 #include <stdio.h>
 #include <sys/stat.h>
 #include <fcntl.h>

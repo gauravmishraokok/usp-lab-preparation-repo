@@ -1,3 +1,8 @@
+/*
+Exercise 11b (main.c):
+Program to differentiate between dup and dup2 functions.
+*/
+
 #include <unistd.h>
 #include <sys/wait.h>
 

@@ -1,5 +1,10 @@
 #include <fcntl.h>
 #include <unistd.h>
+/*
+Exercise 7b:
+C program to simulate copy command by accepting the filenames from the command line. Report all errors.
+*/
+
 #include <stdio.h>
 
 int main(int c, char *v[])

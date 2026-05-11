@@ -1,3 +1,8 @@
+/*
+Exercise 2b:
+Write a C program to simulate system function.
+*/
+
 #include <stdio.h>
 #include <unistd.h>
 #include <sys/wait.h>

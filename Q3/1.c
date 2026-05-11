@@ -1,5 +1,10 @@
 #include <dirent.h>
 #include <sys/stat.h>
+/*
+Exercise 3a:
+Write a C program to remove empty files from the given directory.
+*/
+
 #include <stdio.h>
 // NOTE: USAGE IS "./a.out . ". is for current directory"
 int main(int c, char *v[])

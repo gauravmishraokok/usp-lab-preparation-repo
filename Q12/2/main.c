@@ -1,3 +1,8 @@
+/*
+Exercise 12.2 (main.c):
+Demonstrates exec() with environment variables.
+*/
+
 #include <unistd.h>
 #include <sys/wait.h>
 

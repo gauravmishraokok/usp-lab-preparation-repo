@@ -1,3 +1,8 @@
+/*
+Exercise 12.1 (problem.c):
+Demonstrates zombie process creation.
+*/
+
 #include <unistd.h>
 
 int main()

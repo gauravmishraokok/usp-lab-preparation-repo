@@ -1,3 +1,8 @@
+/*
+Exercise 10a:
+Write a C program such that it initializes itself as a Daemon Process.
+*/
+
 #include <unistd.h>
 #include <stdlib.h>
 #include <fcntl.h>

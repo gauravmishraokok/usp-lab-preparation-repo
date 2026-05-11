@@ -1,3 +1,8 @@
+/*
+Exercise 11b (add.c):
+Helper program for demonstrating dup and dup2 functions.
+*/
+
 #include <stdio.h>
 #include <stdlib.h>
 

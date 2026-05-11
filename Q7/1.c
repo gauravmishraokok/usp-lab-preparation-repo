@@ -1,3 +1,8 @@
+/*
+Exercise 7a:
+Write a C program to illustrate the effect of setjmp and longjmp functions on register and volatile variables.
+*/
+
 #include <stdio.h>
 #include <setjmp.h>
 

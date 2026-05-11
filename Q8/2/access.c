@@ -1,3 +1,8 @@
+/*
+Exercise 8b (access.c):
+Program to show the use of the access function (executed by child process).
+*/
+
 #include <stdio.h>
 #include <unistd.h>
 

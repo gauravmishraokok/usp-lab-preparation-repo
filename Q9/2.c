@@ -1,5 +1,14 @@
 #include <fcntl.h>
 #include <unistd.h>
+/*
+Exercise 9b:
+Write a C program to:
+  i. To read the first 20 characters from a file.
+  ii. Seek to 10th byte from the beginning and display 20 characters from there.
+  iii. Seek 10 bytes ahead from the current file offset and display 20 characters.
+  iv. Display the file size.
+*/
+
 #include <stdio.h>
 
 int main(int c, char *v[])

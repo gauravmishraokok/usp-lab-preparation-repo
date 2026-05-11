@@ -1,3 +1,7 @@
+/*
+Exercise 12.2 (echoall.c):
+*/
+
 #include <stdio.h>
 
 extern char **environ;

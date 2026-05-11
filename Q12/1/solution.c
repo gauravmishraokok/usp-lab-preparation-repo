@@ -1,3 +1,8 @@
+/*
+Exercise 12.1 (solution.c):
+Demonstrates proper zombie process handling using wait().
+*/
+
 #include <unistd.h>
 #include <sys/wait.h>
 
